@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastón Guillaux Salinas — Engineering Manager · Trading Infrastructure, Cloud HPC &amp; Production Engineering</title>
+    <meta name="description" content="Executive portfolio of Gastón Guillaux — Engineering Manager at XP Inc. leading mission-critical trading infrastructure, elastic Azure VMSS HPC (30% FinOps cut), 200ms → 2ms Brazil order latency, 80% incident reduction, and 2 → 18 org scaling.">
+    <meta property="og:title" content="Gastón Guillaux — Engineering Manager · Trading Infrastructure, Cloud HPC &amp; Production Engineering">
+    <meta property="og:description" content="Building mission-critical trading infrastructure, elastic cloud HPC, and reliable production systems — 200ms → 2ms latency, 30% FinOps cut, 80% fewer incidents.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gguillaux.github.io/ggx/">
+    <meta property="og:image" content="https://gguillaux.github.io/ggx/assets/og-thumbnail.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Gastón Guillaux — Engineering Manager · Trading Infrastructure, Cloud HPC &amp; Production Engineering">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gastón Guillaux — Engineering Manager · Trading Infrastructure, Cloud HPC &amp; Production Engineering">
+    <meta name="twitter:description" content="Building mission-critical trading infrastructure, elastic cloud HPC, and reliable production systems — 200ms → 2ms latency, 30% FinOps cut, 80% fewer incidents.">
+    <meta name="twitter:image" content="https://gguillaux.github.io/ggx/assets/og-thumbnail.png">
+    <link rel="canonical" href="https://gguillaux.github.io/ggx/">
+    <meta name="theme-color" content="#060a14">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Gastón Guillaux Salinas",
+        "alternateName": "Gastón Guillaux",
+        "jobTitle": "Engineering Manager",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "XP Inc."
+        },
+        "url": "https://gguillaux.github.io/ggx/",
+        "email": "mailto:gaston.salinas@alumni.usp.br",
+        "sameAs": [
+            "https://www.linkedin.com/in/gguillaux",
+            "https://github.com/gguillaux"
+        ],
+        "alumniOf": [
+            {
+                "@type": "CollegeOrUniversity",
+                "name": "Universidade de São Paulo"
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "name": "FIAP"
+            }
+        ],
+        "knowsLanguage": [
+            "English",
+            "Spanish",
+            "Portuguese",
+            "French",
+            "Italian"
+        ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('ggx-theme');
+                var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+                document.documentElement.dataset.theme = theme;
+                var tc = document.querySelector('meta[name="theme-color"]');
+                if (tc) tc.setAttribute('content', theme === 'light' ? '#f6f8fc' : '#060a14');
+            } catch (e) {
+                document.documentElement.dataset.theme = 'dark';
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Gastón Guillaux — Home" data-i18n-aria-label="brandAria">
+                <img class="brand-mark" src="assets/favicon.svg" alt="" width="36" height="36" aria-hidden="true">
+                <span class="brand-name">Gastón Guillaux</span>
+            </a>
+
+            <nav class="site-nav" aria-label="Primary navigation" data-i18n-aria-label="navAria">
+                <ul class="nav-links">
+                    <li><a href="#highlights" data-i18n="navHighlights">Highlights</a></li>
+                    <li><a href="#pillars" data-i18n="navPillars">Pillars</a></li>
+                    <li><a href="#experience" data-i18n="navExperience">Experience</a></li>
+                    <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+                    <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+                    <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-controls">
+                <div class="lang-switch" role="group" aria-label="Language selector" data-i18n-aria-label="langGroupAria">
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">PT</button>
+                </div>
+
+                <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="true" aria-label="Switch to light theme" title="Switch theme">
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                    </svg>
+                </button>
+
+                <button type="button" id="print-btn" class="control-btn print-btn">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 9V2h12v7"/>
+                        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                        <rect x="6" y="14" width="12" height="8"/>
+                    </svg>
+                    <span data-i18n="printBtn">Print / PDF</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Split Modern Hero -->
+        <section id="top" class="hero">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-layout">
+                <div class="hero-main">
+                    <div class="hero-meta-row">
+                        <p class="status-pill">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span data-i18n="heroEyebrow">Engineering Manager · XP Inc.</span>
+                        </p>
+                        <p class="hero-location">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span data-i18n="heroLocation">São Paulo, Brazil</span>
+                        </p>
+                    </div>
+
+                    <h1 class="hero-title">Gastón <span class="text-gradient">Guillaux</span></h1>
+                    <p class="hero-subtitle" data-i18n="heroSubtitle">Building mission-critical trading infrastructure, elastic cloud HPC, and high-reliability production platforms — combining hands-on C++/Python engineering, AI-assisted diagnostics, and scalable team leadership.</p>
+                    <p class="hero-motto" data-i18n="heroMotto">Sapere aude! — Dare to know</p>
+
+                    <p class="print-contact-bar">
+                        <a href="mailto:gaston.salinas@alumni.usp.br">gaston.salinas@alumni.usp.br</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="https://www.linkedin.com/in/gguillaux" target="_blank" rel="noopener noreferrer">linkedin.com/in/gguillaux</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="https://github.com/gguillaux" target="_blank" rel="noopener noreferrer">github.com/gguillaux</a>
+                    </p>
+
+                    <div class="action-bar" role="group" aria-label="Profile links" data-i18n-aria-label="heroActionsAria">
+                        <a class="btn btn-primary" href="https://www.linkedin.com/in/gguillaux" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a class="btn btn-secondary" href="https://github.com/gguillaux" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a class="btn btn-secondary" href="mailto:gaston.salinas@alumni.usp.br">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                            <span>gaston.salinas@alumni.usp.br</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Scope Bento Card -->
+                <aside class="scope-card" aria-label="Current role snapshot" data-i18n-aria-label="scopeCardAria">
+                    <p class="scope-eyebrow" data-i18n="scopeEyebrow">CURRENT SCOPE · XP INC.</p>
+                    <div class="scope-grid">
+                        <div class="scope-tile">
+                            <span class="scope-value" data-i18n="scopeV1">4 Squads</span>
+                            <span class="scope-label" data-i18n="scopeL1">Scaled 2 → 18, stabilized at 15</span>
+                        </div>
+                        <div class="scope-tile">
+                            <span class="scope-value" data-i18n="scopeV2">50+ Apps</span>
+                            <span class="scope-label" data-i18n="scopeL2">Brazil's largest brokerage · bank &amp; treasury</span>
+                        </div>
+                        <div class="scope-tile">
+                            <span class="scope-value" data-i18n="scopeV3">30% FinOps</span>
+                            <span class="scope-label" data-i18n="scopeL3">Cost cut on elastic Azure HPC</span>
+                        </div>
+                        <div class="scope-tile">
+                            <span class="scope-value" data-i18n="scopeV4">Before 5 AM</span>
+                            <span class="scope-label" data-i18n="scopeL4">&gt;3h faster daily SOD/EOD readiness</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Career Outcomes & About -->
+        <section id="highlights" class="section reveal">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker" data-i18n="highlightsKicker">PROVEN IMPACT</span>
+                    <h2 class="section-title" data-i18n="highlightsTitle">Career Outcomes</h2>
+                    <p class="section-subtitle" data-i18n="highlightsSubtitle">Measured reliability, modernization, cloud scale, and talent-development results.</p>
+                </div>
+
+                <dl class="metrics-bento">
+                    <div class="metric-card">
+                        <dt class="metric-label" data-i18n="m1Label">Core Brokerage Incident Reduction</dt>
+                        <dd class="metric-value text-gradient">80%</dd>
+                        <dd class="metric-context" data-i18n="m1Context">Cut incidents by 80% and saved &gt;3h daily on SOD/EOD — Brazil's largest brokerage ready before 5:00 AM · XP Inc.</dd>
+                    </div>
+                    <div class="metric-card">
+                        <dt class="metric-label" data-i18n="m2Label">Cloud HPC Cost Reduction (FinOps)</dt>
+                        <dd class="metric-value text-gradient">30%</dd>
+                        <dd class="metric-context" data-i18n="m2Context">Cut Quant XVA cloud spend via Azure VMSS autoscale &amp; scale-to-zero orchestration with Microsoft · XP Inc.</dd>
+                    </div>
+                    <div class="metric-card">
+                        <dt class="metric-label" data-i18n="m3Label">Order Latency (Brazil)</dt>
+                        <dd class="metric-value text-gradient">200ms → 2ms</dd>
+                        <dd class="metric-context" data-i18n="m3Context">Cut Brazil latency 200ms → 2ms &amp; US 2s → 110ms (Apama → C++); scaled 35 → 750+ BDR pairs · XP Inc.</dd>
+                    </div>
+                    <div class="metric-card">
+                        <dt class="metric-label" data-i18n="m4Label">Org Scaling &amp; Leader Growth</dt>
+                        <dd class="metric-value text-gradient">2 → 18</dd>
+                        <dd class="metric-context" data-i18n="m4Context">Scaled 2 → 18 engineers in 3 yrs (15 after promoting a Tech Lead) &amp; led 800+ RHEL migrations · XP Inc.</dd>
+                    </div>
+                </dl>
+
+                <div class="about-card">
+                    <div class="about-body">
+                        <p data-i18n-html="aboutP1">Over 11 years at <strong>XP Inc.</strong> and <strong>J.P. Morgan</strong>, I have built and led engineering teams where downtime and latency carry direct financial impact — operating across low-latency <strong>C++ / Apama</strong> trading desks, elastic <strong>Azure VMSS</strong> HPC grids, regulatory GRC, and 50+ Treasury, Bank, and Brokerage platforms.</p>
+                        <p data-i18n-html="aboutP2">My path began in <strong>philosophy (USP)</strong> and <strong>economic journalism (Folha de S.Paulo)</strong>, paired with an <strong>MBA in AI &amp; ML (FIAP)</strong> and hands-on Python engineering. I lead as a high-ownership problem solver and cross-team connector — combining safety-critical checklist discipline (<em>The Checklist Manifesto</em>), leader development, and daily AI-assisted diagnostics (<strong>Claude / Copilot</strong>).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Pillars @ XP Inc. -->
+        <section id="pillars" class="section section-alt reveal">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker" data-i18n="pillarsKicker">XP INC. · 4 SQUADS</span>
+                    <h2 class="section-title" data-i18n="pillarsTitle">Leadership Pillars</h2>
+                    <p class="section-subtitle" data-i18n="pillarsSubtitle">End-to-end ownership across trading infrastructure, cloud FinOps, regulatory risk, batch continuity, and banking automation.</p>
+                </div>
+
+                <div class="pillars-grid">
+                    <!-- Pillar 1: HFT & HPC -->
+                    <article class="pillar-card">
+                        <div class="pillar-top">
+                            <div class="pillar-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                                </svg>
+                            </div>
+                            <span class="pillar-tag" data-i18n="p1Tag">Squad 01 · Trading &amp; Cloud</span>
+                        </div>
+                        <h3 class="pillar-title" data-i18n="p1Title">Algotrading (HFT), Low Latency &amp; HPC (Quant XVA)</h3>
+                        <ul class="pillar-list">
+                            <li data-i18n-html="p1B1"><strong>Low-latency trading &amp; market making:</strong> squad owning order routing, BDR and options market making (<strong>Broadridge Tbricks</strong>), and <strong>C++ / Apama</strong> HFT execution infrastructure.</li>
+                            <li data-i18n-html="p1B2"><strong>Elastic XVA pricing grid (Azure VMSS &amp; NVIDIA):</strong> partnering with <strong>Microsoft</strong> on VMSS autoscale / scale-to-zero, <strong>NVIDIA</strong> on modernizing the XVA pricing tech stack, and <strong>Dell</strong> on low-latency server infrastructure.</li>
+                            <li data-i18n-html="p1B3"><strong>FinOps &amp; cost governance:</strong> continuous workload optimization, automated lifecycle teardown, and custom FinOps control dashboards for elastic compute.</li>
+                        </ul>
+                        <ul class="chip-row" aria-label="Technologies and scope">
+                            <li>HFT</li>
+                            <li>C++ &amp; Apama</li>
+                            <li>Broadridge Tbricks</li>
+                            <li>Azure VMSS</li>
+                            <li>NVIDIA · Dell</li>
+                        </ul>
+                    </article>
+
+                    <!-- Pillar 2: GRC & RSA Archer -->
+                    <article class="pillar-card">
+                        <div class="pillar-top">
+                            <div class="pillar-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    <path d="m9 12 2 2 4-4"/>
+                                </svg>
+                            </div>
+                            <span class="pillar-tag" data-i18n="p2Tag">Squad 02 · Risk &amp; Governance</span>
+                        </div>
+                        <h3 class="pillar-title" data-i18n="p2Title">GRC, Risk &amp; Audit (RSA Archer IRM)</h3>
+                        <ul class="pillar-list">
+                            <li data-i18n-html="p2B1"><strong>Governance &amp; risk platform:</strong> squad running <strong>RSA Archer GRC</strong> directly supporting Corporate Risk, Audit, and regulatory controls across <strong>SOX / SEC, BCB, CVM, and B3</strong>.</li>
+                            <li data-i18n-html="p2B2"><strong>Operational resilience &amp; cloud migration:</strong> leading risk controls, <strong>Business Impact Analysis (BIA)</strong>, and the ongoing <strong>RSA Archer move-to-cloud</strong> program backed by official Associate &amp; Administrator Specialist certifications.</li>
+                        </ul>
+                        <ul class="chip-row" aria-label="Technologies and scope">
+                            <li>RSA Archer IRM</li>
+                            <li>GRC</li>
+                            <li>BIA</li>
+                            <li data-i18n="chipRiskAudit">Risk &amp; Audit</li>
+                            <li>Compliance</li>
+                        </ul>
+                    </article>
+
+                    <!-- Pillar 3: Nightly Batch & SOD/EOD -->
+                    <article class="pillar-card">
+                        <div class="pillar-top">
+                            <div class="pillar-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                                </svg>
+                            </div>
+                            <span class="pillar-tag" data-i18n="p3Tag">Squad 03 · Run The Bank</span>
+                        </div>
+                        <h3 class="pillar-title" data-i18n="p3Title">Nightly Batch &amp; Critical Production (SOD/EOD)</h3>
+                        <ul class="pillar-list">
+                            <li data-i18n-html="p3B1"><strong>Checklist-driven continuity:</strong> critical-process checklists (<em>The Checklist Manifesto</em>) and runbooks governing overnight SOD/EOD batch readiness ahead of market open.</li>
+                            <li data-i18n-html="p3B2"><strong>Core market platforms:</strong> end-to-end production ownership across trading and post-trade systems (<strong>B3/Sinacor, Orchestrade, INOA</strong>) for Treasury, Bank, and Brokerage.</li>
+                        </ul>
+                        <ul class="chip-row" aria-label="Technologies and scope">
+                            <li>SOD / EOD Batch</li>
+                            <li data-i18n="chipChecklists">Checklist Manifesto</li>
+                            <li>B3 / Sinacor</li>
+                            <li>Orchestrade</li>
+                            <li>INOA</li>
+                        </ul>
+                    </article>
+
+                    <!-- Pillar 4: RPA / UiPath -->
+                    <article class="pillar-card">
+                        <div class="pillar-top">
+                            <div class="pillar-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="4" y="4" width="16" height="16" rx="2"/>
+                                    <rect x="9" y="9" width="6" height="6"/>
+                                    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+                                </svg>
+                            </div>
+                            <span class="pillar-tag" data-i18n="p4Tag">Squad 04 · Operational Automation</span>
+                        </div>
+                        <h3 class="pillar-title" data-i18n="p4Title">Operational Automation &amp; Toil Reduction (RPA / UiPath)</h3>
+                        <ul class="pillar-list">
+                            <li data-i18n-html="p4B1"><strong>Toil elimination &amp; resilience:</strong> leading the <strong>UiPath RPA</strong> squad in partnership with internal infra teams and <strong>UiPath</strong> to automate SOD/EOD routines, banking boot sequences, asset onboarding, and cross-app controls.</li>
+                            <li data-i18n-html="p4B2"><strong>Proactive diagnostics &amp; internal tooling:</strong> analytical workflows powered by <strong>Claude &amp; GitHub Copilot (OpenCode)</strong> to catch <strong>Oracle / SQL Server</strong> table/index degradation and anomalous growth early, prioritize purges, and structure incident root-cause knowledge via the <strong>ServiceNow API</strong>.</li>
+                        </ul>
+                        <ul class="chip-row" aria-label="Technologies and scope">
+                            <li>UiPath RPA</li>
+                            <li data-i18n="chipToil">Toil Reduction</li>
+                            <li data-i18n="chipBankOps">Banking Ops</li>
+                            <li data-i18n="chipSodAuto">SOD/EOD Automation</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section reveal">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker" data-i18n="expKicker">EXPERIENCE</span>
+                    <h2 class="section-title" data-i18n="expTitle">Career Track Record</h2>
+                    <p class="section-subtitle" data-i18n="expSubtitle">A decade of progression across capital markets engineering, trading operations, and financial platforms.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- XP Inc. -->
+                    <article class="timeline-entry timeline-group">
+                        <div class="company-header">
+                            <div>
+                                <h3 class="company-name">XP Inc.</h3>
+                                <p class="company-meta" data-i18n="xpMeta">Internal progression · 2 roles</p>
+                            </div>
+                            <time class="period-badge" datetime="2021-05" data-i18n="xpTenure">May 2021 – Present</time>
+                        </div>
+
+                        <div class="role-progression">
+                            <div class="role-block">
+                                <div class="role-header">
+                                    <div>
+                                        <h4 class="role-title" data-i18n="xpMgrTitle">Engineering Manager — Capital Markets &amp; Production Platforms</h4>
+                                        <span class="track-badge" data-i18n="badgeLeadership">Leadership &amp; Operations</span>
+                                    </div>
+                                    <time class="role-period" datetime="2023-09" data-i18n="xpMgrPeriod">Sep 2023 – Present</time>
+                                </div>
+                                <ul class="role-list">
+                                    <li data-i18n-html="xpMgrB1"><strong>Org Scaling &amp; Leader Development:</strong> Scaled the org from <strong>2 analysts to 18 engineers in 3 years</strong>, then <strong>promoted a direct report to Tech Lead</strong> (transitioning analysts under their leadership and stabilizing direct span at <strong>15 across 4 squads</strong>); partnered with internal infra teams and <strong>Dell</strong> on server infrastructure.</li>
+                                    <li data-i18n-html="xpMgrB2"><strong>Checklist-Driven Reliability (SOD/EOD):</strong> Instituted safety-critical checklists (<em>The Checklist Manifesto</em>), cutting overnight batch by <strong>&gt;3 hours</strong> (ready <strong>before 5:00 AM daily</strong>) and incidents by <strong>80%</strong> across 50+ Treasury, Bank, and Brokerage apps (B3/Sinacor, Orchestrade, INOA).</li>
+                                    <li data-i18n-html="xpMgrB3"><strong>Elastic Azure HPC, FinOps &amp; Compute Modernization:</strong> Cut <strong>7-figure annual cloud compute spend</strong> on Quant XVA by <strong>30%</strong> with <strong>Microsoft</strong> via <strong>Azure VMSS</strong> autoscale &amp; scale-to-zero orchestration, while partnering with <strong>NVIDIA</strong> to modernize the XVA pricing tech stack.</li>
+                                    <li data-i18n-html="xpMgrB4"><strong>Proactive DB Diagnostics &amp; AI-Assisted Ops:</strong> Built analytical workflows using <strong>Claude / GitHub Copilot (OpenCode)</strong> to catch <strong>Oracle / SQL Server</strong> object, table, and index degradation early — prioritizing purges, anomalous growth, and index creation — while pairing <strong>ServiceNow API</strong> incident correlation with structured root-cause documentation, FinOps dashboards, and <strong>RSA Archer</strong> cloud-migration tracking.</li>
+                                    <li data-i18n-html="xpMgrB5"><strong>Modernization, Automation &amp; Regulatory GRC:</strong> Lead the certified <strong>RSA Archer IRM / GRC</strong> squad supporting Corporate Risk, Audit, BIA, and <strong>SOX / SEC, BCB, CVM, and B3</strong> controls; delivered zero-disruption migration of <strong>800+ servers (CentOS → RHEL)</strong> and scaled <strong>UiPath RPA</strong> across banking workflows.</li>
+                                </ul>
+                                <ul class="chip-row" aria-label="Scope and technologies">
+                                    <li data-i18n="tag4Squads">4 Squads · 15 Eng</li>
+                                    <li data-i18n="tag50Apps">50+ Applications</li>
+                                    <li data-i18n="chip80Tag">80% Fewer Incidents</li>
+                                    <li data-i18n="chip30Tag">30% FinOps Cut</li>
+                                    <li>CentOS → RHEL</li>
+                                    <li>UiPath RPA</li>
+                                    <li>RSA Archer</li>
+                                </ul>
+                            </div>
+
+                            <div class="role-block">
+                                <div class="role-header">
+                                    <div>
+                                        <h4 class="role-title" data-i18n="xpAlgoTitle">AlgoTrading Engineer — Treasuries</h4>
+                                        <span class="track-badge" data-i18n="badgeTradingEng">Trading Engineering</span>
+                                    </div>
+                                    <time class="role-period" datetime="2021-05" data-i18n="xpAlgoPeriod">May 2021 – Sep 2023</time>
+                                </div>
+                                <ul class="role-list">
+                                    <li data-i18n-html="xpAlgoB1"><strong>Low-Latency Port (Apama → C++):</strong> Refactored legacy <strong>Apama (CEP)</strong> strategy code and collaborated on porting it to <strong>C++</strong>, cutting order-submission latency from <strong>200 ms → 2 ms in Brazil</strong> and <strong>2 s → 110 ms to the US</strong>.</li>
+                                    <li data-i18n-html="xpAlgoB2"><strong>BDR Market-Making Scale:</strong> Built out the strategy infrastructure from <strong>1 to 6 servers</strong>, scaling cross-listed equity arbitrage pairs (e.g., PETR4 × PBR) from <strong>35 to 750+ pairs</strong> and enabling XP Inc. to become <strong>Brazil's largest BDR market maker</strong>.</li>
+                                    <li data-i18n-html="xpAlgoB3"><strong>0-to-1 Options Market Making:</strong> Stood up <strong>4 production servers</strong> and deployed <strong>Broadridge Tbricks</strong> to launch XP Inc.'s <strong>first-ever options market-making platform</strong>.</li>
+                                </ul>
+                                <ul class="chip-row" aria-label="Scope and technologies">
+                                    <li>C++</li>
+                                    <li>Apama (CEP)</li>
+                                    <li>Broadridge Tbricks</li>
+                                    <li data-i18n="tagBdrOptionsMm">BDR &amp; Options Market Making</li>
+                                    <li data-i18n="tagAlgoTrading">Algorithmic Trading</li>
+                                    <li>HFT</li>
+                                    <li data-i18n="tagTreasuries">Treasuries</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- J.P. Morgan -->
+                    <article class="timeline-entry timeline-group">
+                        <div class="company-header">
+                            <div>
+                                <h3 class="company-name">J.P. Morgan</h3>
+                                <p class="company-meta" data-i18n="jpmMeta">6 years 5 months · Promoted Intern → Senior Associate</p>
+                            </div>
+                            <time class="period-badge" datetime="2015-01" data-i18n="jpmTenure">Jan 2015 – May 2021</time>
+                        </div>
+
+                        <div class="role-progression">
+                            <div class="role-block">
+                                <div class="role-header">
+                                    <div>
+                                        <h4 class="role-title" data-i18n="jpmSrTitle">Senior Associate — Trading Systems Production Engineering (Cash Equities, Futures &amp; Derivatives)</h4>
+                                        <span class="track-badge" data-i18n="badgeTradingTech">Trading Technology</span>
+                                    </div>
+                                    <time class="role-period" datetime="2020-02" data-i18n="jpmSrPeriod">Feb 2020 – May 2021</time>
+                                </div>
+                                <ul class="role-list">
+                                    <li data-i18n-html="jpmSrB1"><strong>Incident Reduction:</strong> Cut monthly incident volume by <strong>60% across my 6-year tenure</strong> through automation, checklists, runbooks, and ITIL incident/problem management.</li>
+                                    <li data-i18n-html="jpmSrB2"><strong>Mentorship &amp; Hiring:</strong> Trained and mentored 6 interns across my 6-year tenure, with <strong>5 hired full-time (83% conversion)</strong>.</li>
+                                    <li data-i18n="jpmSrB3">Debugged trading strategy executions and FIX messaging transformations for global capital markets desks, while overseeing risk controls via B3-Line / Firmsoft.</li>
+                                    <li data-i18n="jpmSrB4">Built operational tooling and automated reporting in Python, Go, Node.js, and SQL.</li>
+                                </ul>
+                                <ul class="chip-row" aria-label="Scope and technologies">
+                                    <li data-i18n="tagCashEquities">Cash Equities</li>
+                                    <li data-i18n="tagFutDer">Futures &amp; Derivatives</li>
+                                    <li>FIX Protocol</li>
+                                    <li>B3-Line / Firmsoft</li>
+                                    <li>ITIL</li>
+                                    <li>Python</li>
+                                    <li>Go</li>
+                                    <li>Node.js</li>
+                                    <li>SQL</li>
+                                </ul>
+                            </div>
+
+                            <div class="role-block">
+                                <div class="role-header">
+                                    <div>
+                                        <h4 class="role-title" data-i18n="jpmAssocTitle">Associate — Production Management, Equities &amp; Derivatives</h4>
+                                        <span class="track-badge" data-i18n="badgeProdMgmt">Production Management</span>
+                                    </div>
+                                    <time class="role-period" datetime="2018-02" data-i18n="jpmAssocPeriod">Feb 2018 – Feb 2020</time>
+                                </div>
+                                <ul class="role-list">
+                                    <li data-i18n="jpmAssocB1">Supported Latam CIB trading applications and coordinated deployments, enhancements, and fixes with teams in the USA, Mexico, Chile, Argentina, and Brazil.</li>
+                                    <li data-i18n="jpmAssocB2">Built automated alerting in ITRS Geneos and Splunk alongside internal web tools, automation, data extraction, and ETL pipelines (Python, Flask, SQL, REST).</li>
+                                </ul>
+                                <ul class="chip-row" aria-label="Scope and technologies">
+                                    <li>Latam CIB</li>
+                                    <li>ITRS Geneos</li>
+                                    <li>Splunk</li>
+                                    <li>Python / Flask</li>
+                                    <li>RPA &amp; ETL</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="earlier-progression" data-i18n="jpmEarlier">Earlier progression at J.P. Morgan: Analyst (May 2016 – Feb 2018) · Intern (Jan 2015 – May 2016)</p>
+                    </article>
+
+                    <!-- Earlier Career · Journalism & Academia (2008 – 2014) -->
+                    <article class="timeline-entry timeline-earlier">
+                        <div class="company-header">
+                            <div>
+                                <h3 class="company-name" data-i18n="earlierTitle">Earlier Career · Journalism &amp; Academia</h3>
+                                <p class="company-meta" data-i18n="earlierMeta">Foundational years in writing, research, and economic analysis</p>
+                            </div>
+                            <time class="period-badge" datetime="2008-06">2008 – 2014</time>
+                        </div>
+
+                        <ul class="earlier-career-list">
+                            <li>
+                                <div class="earlier-row-head">
+                                    <strong>Folha de S.Paulo</strong>
+                                    <span class="earlier-period" data-i18n="e1Period">Sep 2012 – Dec 2014</span>
+                                </div>
+                                <p data-i18n-html="e1Text"><em>Opinion &amp; Economics Copy Editor · Trainee</em> — Daily editing for print and digital editions, market index monitoring, 2012 &amp; 2014 election coverage, and a public-data campaign finance journalism project.</p>
+                            </li>
+                            <li>
+                                <div class="earlier-row-head">
+                                    <strong>Universidade de São Paulo (USP — FFLCH)</strong>
+                                    <span class="earlier-period" data-i18n="e2Period">Nov 2010 – Sep 2012</span>
+                                </div>
+                                <p data-i18n-html="e2Text"><em>Philosophy Research Scholarship</em> — Continental philosophy and 20th-century French phenomenology (Paul Ricoeur).</p>
+                            </li>
+                            <li class="print-hide">
+                                <div class="earlier-row-head">
+                                    <strong>Casa do Saber</strong>
+                                    <span class="earlier-period" data-i18n="e3Period">Jun 2008 – Aug 2010</span>
+                                </div>
+                                <p data-i18n-html="e3Text"><em>Course Assistant</em> — Supported leading Brazilian university scholars across 40+ courses in Philosophy, Economics, History, Sociology, and Art.</p>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+
+                <aside class="transparency-note" aria-label="Career record note">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 16v-4M12 8h.01"/>
+                    </svg>
+                    <p data-i18n-html="transparencyNote">Visit my <a href="https://www.linkedin.com/in/gguillaux" target="_blank" rel="noopener noreferrer">LinkedIn profile</a> for the complete chronological record, recommendations, and live updates.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Selected Open-Source & AI Projects -->
+        <section id="projects" class="section section-alt reveal">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker" data-i18n="projKicker">OPEN SOURCE &amp; AI</span>
+                    <h2 class="section-title" data-i18n="projTitle">Selected Projects</h2>
+                    <p class="section-subtitle" data-i18n="projSubtitle">Hands-on repositories spanning quantitative valuation, humanities &amp; knowledge systems, and machine learning.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <a class="project-card" href="https://github.com/gguillaux/intrinsic" target="_blank" rel="noopener noreferrer">
+                        <div class="project-top">
+                            <span class="project-badge" data-i18n="proj1Badge">Python · FastAPI · pytest</span>
+                            <svg class="project-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17 17 7M7 7h10v10"/>
+                            </svg>
+                        </div>
+                        <h3 class="project-name">intrinsic</h3>
+                        <p class="project-desc" data-i18n="proj1Desc">Full-stack fundamental analysis engine built with a FastAPI backend, decoupled caching &amp; data aggregation for B3 and US equities/REITs, automated pytest suite, and GitHub Actions CI.</p>
+                        <span class="project-link-label">github.com/gguillaux/intrinsic</span>
+                    </a>
+
+                    <a class="project-card" href="https://github.com/gguillaux/klughub-codex" target="_blank" rel="noopener noreferrer">
+                        <div class="project-top">
+                            <span class="project-badge" data-i18n="proj2Badge">Python · Knowledge Codex</span>
+                            <svg class="project-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17 17 7M7 7h10v10"/>
+                            </svg>
+                        </div>
+                        <h3 class="project-name">klughub-codex</h3>
+                        <p class="project-desc" data-i18n="proj2Desc">Structured repository and knowledge codex bridging philosophy, humanities, and general knowledge.</p>
+                        <span class="project-link-label">github.com/gguillaux/klughub-codex</span>
+                    </a>
+
+                    <a class="project-card" href="https://github.com/gguillaux/mlguide" target="_blank" rel="noopener noreferrer">
+                        <div class="project-top">
+                            <span class="project-badge" data-i18n="proj3Badge">★ 8 · Machine Learning</span>
+                            <svg class="project-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17 17 7M7 7h10v10"/>
+                            </svg>
+                        </div>
+                        <h3 class="project-name">mlguide</h3>
+                        <p class="project-desc" data-i18n="proj3Desc">Community-starred reference guide curating courses, technical articles, and foundational machine learning resources.</p>
+                        <span class="project-link-label">github.com/gguillaux/mlguide</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Senior-Grade Tech Stack & Skills -->
+        <section id="skills" class="section reveal">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker" data-i18n="skillsKicker">CAPABILITIES</span>
+                    <h2 class="section-title" data-i18n="skillsTitle">Tech Stack &amp; Core Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3 data-i18n="sk1Title">Cloud, HPC &amp; Observability</h3>
+                        <ul class="skill-chips">
+                            <li class="skill-chip">Microsoft Azure (VMSS, AVD, AKS)</li>
+                            <li class="skill-chip" data-i18n="sk1c2">Elastic Scale-to-Zero HPC</li>
+                            <li class="skill-chip">Cloud FinOps</li>
+                            <li class="skill-chip">Linux (RHEL, Ubuntu)</li>
+                            <li class="skill-chip">Bash</li>
+                            <li class="skill-chip" data-i18n="sk1c5">Oracle &amp; SQL Server Tuning</li>
+                            <li class="skill-chip">Dynatrace</li>
+                            <li class="skill-chip">ITRS Geneos</li>
+                            <li class="skill-chip">Splunk</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3 data-i18n="sk2Title">Trading &amp; Capital Markets</h3>
+                        <ul class="skill-chips">
+                            <li class="skill-chip" data-i18n="sk2c1">High-Frequency Trading (HFT)</li>
+                            <li class="skill-chip" data-i18n="sk2c2">Algorithmic Trading</li>
+                            <li class="skill-chip">Apama (CEP)</li>
+                            <li class="skill-chip">Broadridge Tbricks</li>
+                            <li class="skill-chip">FIX Protocol</li>
+                            <li class="skill-chip" data-i18n="sk2c5">B3 / Sinacor &amp; Risk Controls</li>
+                            <li class="skill-chip">Orchestrade</li>
+                            <li class="skill-chip">Fidessa &amp; Bloomberg / EMSX</li>
+                            <li class="skill-chip" data-i18n="sk2c9">BDR &amp; Options Market Making</li>
+                            <li class="skill-chip" data-i18n="sk2c10">SOD / EOD Operations</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3 data-i18n="sk3Title">Engineering, Automation &amp; AI</h3>
+                        <ul class="skill-chips">
+                            <li class="skill-chip">C++</li>
+                            <li class="skill-chip">Python (FastAPI, pytest)</li>
+                            <li class="skill-chip">Go</li>
+                            <li class="skill-chip">SQL</li>
+                            <li class="skill-chip">JavaScript / Node.js</li>
+                            <li class="skill-chip">Claude &amp; GitHub Copilot (OpenCode)</li>
+                            <li class="skill-chip" data-i18n="sk3c6">LLM &amp; Agentic Workflows</li>
+                            <li class="skill-chip" data-i18n="sk3c9">ServiceNow API &amp; Diagnostics</li>
+                            <li class="skill-chip" data-i18n="sk3c7">Quantitative Valuation</li>
+                            <li class="skill-chip">UiPath (RPA)</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3 data-i18n="sk4Title">Leadership, Reliability &amp; Governance</h3>
+                        <ul class="skill-chips">
+                            <li class="skill-chip" data-i18n="sk4c1">Engineering Management &amp; Org Scaling</li>
+                            <li class="skill-chip" data-i18n="sk4c2">Production Engineering &amp; Reliability</li>
+                            <li class="skill-chip" data-i18n="sk4c3">Checklist-Driven Reliability</li>
+                            <li class="skill-chip" data-i18n="sk4c5">Incident &amp; Problem Management (ITIL)</li>
+                            <li class="skill-chip">RSA Archer IRM / GRC (SOX / SEC, BIA)</li>
+                            <li class="skill-chip" data-i18n="sk4c6">Vendor Partnerships (NVIDIA, Microsoft, Dell)</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications -->
+        <section id="education" class="section section-alt reveal">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker" data-i18n="eduKicker">CREDENTIALS</span>
+                    <h2 class="section-title" data-i18n="eduTitle">Education &amp; Certifications</h2>
+                </div>
+
+                <div class="education-grid">
+                    <article class="education-card">
+                        <div class="edu-meta">
+                            <time class="edu-period">2019 – 2020</time>
+                            <span class="edu-status" data-i18n="eduStatusDone1">Completed</span>
+                        </div>
+                        <h3 class="edu-degree" data-i18n="edu1Degree">MBA — Artificial Intelligence &amp; Machine Learning</h3>
+                        <p class="edu-institution">FIAP</p>
+                    </article>
+                    <article class="education-card">
+                        <div class="edu-meta">
+                            <time class="edu-period">2018 – 2019</time>
+                            <span class="edu-status" data-i18n="eduStatusDone2">Completed</span>
+                        </div>
+                        <h3 class="edu-degree" data-i18n="edu2Degree">Nanodegree — AI for Trading (Python)</h3>
+                        <p class="edu-institution">Udacity</p>
+                    </article>
+                    <article class="education-card">
+                        <div class="edu-meta">
+                            <time class="edu-period">2013</time>
+                            <span class="edu-status" data-i18n="eduStatusExt">Extension</span>
+                        </div>
+                        <h3 class="edu-degree" data-i18n="edu3Degree">Extension Course — Brazilian Economy</h3>
+                        <p class="edu-institution">FAAP</p>
+                    </article>
+                    <article class="education-card">
+                        <div class="edu-meta">
+                            <time class="edu-period">2007 – 2011</time>
+                            <span class="edu-status" data-i18n="eduStatusDone3">Completed</span>
+                        </div>
+                        <h3 class="edu-degree" data-i18n="edu4Degree">Bachelor's Degree — Philosophy</h3>
+                        <p class="edu-institution">Universidade de São Paulo (USP)</p>
+                    </article>
+                </div>
+
+                <div class="certifications-block">
+                    <h3 class="certs-title" data-i18n="certsTitle">Industry Certifications</h3>
+                    <ul class="cert-list">
+                        <li class="cert-item cert-item-highlight">RSA Archer Certified Administrator — Specialist</li>
+                        <li class="cert-item cert-item-highlight">RSA Archer Certified Associate</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages -->
+        <section id="languages" class="section reveal">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker" data-i18n="langsKicker">COMMUNICATION</span>
+                    <h2 class="section-title" data-i18n="langsTitle">Languages</h2>
+                </div>
+                <div class="lang-group">
+                    <ul class="lang-list">
+                        <li class="lang-item"><span data-i18n="langEn">English</span><span class="lang-level" data-i18n="lvlFluent">Fluent / Professional</span></li>
+                        <li class="lang-item"><span data-i18n="langEs">Spanish</span><span class="lang-level" data-i18n="lvlNative1">Native / Bilingual</span></li>
+                        <li class="lang-item"><span data-i18n="langPt">Portuguese</span><span class="lang-level" data-i18n="lvlNative2">Native / Bilingual</span></li>
+                        <li class="lang-item"><span data-i18n="langFr">French</span><span class="lang-level" data-i18n="lvlReading1">Strong Reading</span></li>
+                        <li class="lang-item"><span data-i18n="langIt">Italian</span><span class="lang-level" data-i18n="lvlReading2">Strong Reading</span></li>
+                        <li class="lang-item"><span data-i18n="langDe">German</span><span class="lang-level" data-i18n="lvlBasic1">Basic</span></li>
+                        <li class="lang-item"><span data-i18n="langLa">Latin</span><span class="lang-level" data-i18n="lvlAcademic1">Academic / Basic</span></li>
+                        <li class="lang-item"><span data-i18n="langGr">Ancient Greek</span><span class="lang-level" data-i18n="lvlAcademic2">Academic / Basic</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connect -->
+        <section id="contact" class="section section-alt reveal">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker" data-i18n="contactKicker">GET IN TOUCH</span>
+                    <h2 class="section-title" data-i18n="contactTitle">Connect</h2>
+                </div>
+                <div class="contact-panel">
+                    <div class="contact-info">
+                        <h3 class="contact-heading" data-i18n="contactHeading">Open to meaningful conversations</h3>
+                        <p class="contact-text" data-i18n="contactText">Open to Engineering Management, Production Engineering, and Reliability leadership conversations with global financial institutions and technology companies (São Paulo · global teams).</p>
+                        <div class="contact-actions">
+                            <a class="btn btn-primary" href="mailto:gaston.salinas@alumni.usp.br">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                                </svg>
+                                <span>gaston.salinas@alumni.usp.br</span>
+                            </a>
+                            <button type="button" id="copy-email-btn" class="btn btn-secondary">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                                </svg>
+                                <span data-i18n="copyEmail">Copy email</span>
+                            </button>
+                            <span id="copy-status" class="visually-hidden" role="status" aria-live="polite"></span>
+                            <a class="btn btn-secondary" href="https://www.linkedin.com/in/gguillaux" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                                </svg>
+                                <span data-i18n="contactLinkedIn">LinkedIn Profile</span>
+                            </a>
+                            <a class="btn btn-secondary" href="https://github.com/gguillaux" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                                </svg>
+                                <span data-i18n="contactGitHub">GitHub Profile</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="qr-card">
+                        <div class="qr-frame">
+                            <img src="assets/linkedin-qr.svg" alt="QR code linking to Gastón Guillaux's LinkedIn profile" data-i18n-aria-label="qrAlt" width="172" height="172" loading="lazy">
+                        </div>
+                        <p class="qr-caption" data-i18n="qrCaption">Scan to view LinkedIn</p>
+                        <a class="qr-link" href="https://www.linkedin.com/in/gguillaux" target="_blank" rel="noopener noreferrer">linkedin.com/in/gguillaux</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-brand"><strong>Gastón Guillaux</strong> · <em>Sapere aude!</em></p>
+            <p class="footer-meta" data-i18n="footerMeta">São Paulo, Brazil · Capital Markets &amp; Trading Infrastructure</p>
+        </div>
+    </footer>
+
+    <button type="button" id="scroll-top" class="scroll-top" aria-label="Back to top" data-i18n-aria-label="scrollTopAria">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"/>
+        </svg>
+    </button>
+</body>
+</html>
