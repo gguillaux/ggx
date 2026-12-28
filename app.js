@@ -151,7 +151,7 @@
             proj1Desc: 'Full-stack fundamental analysis engine built with a FastAPI backend, decoupled caching & data aggregation for B3 and US equities/REITs, automated pytest suite, and GitHub Actions CI.',
             proj2Badge: 'Python · Knowledge Codex',
             proj2Desc: 'Structured repository and knowledge codex bridging philosophy, humanities, and general knowledge.',
-            proj3Badge: '★ 8 · Machine Learning',
+            proj3Badge: 'Machine Learning · Reference',
             proj3Desc: 'Community-starred reference guide curating courses, technical articles, and foundational machine learning resources.',
 
             skillsKicker: 'CAPABILITIES',
@@ -366,7 +366,7 @@
             proj1Desc: 'Motor full-stack de análise fundamentalista com backend FastAPI, cache e agregação desacoplados para ações/FIIs da B3 e ativos/REITs dos EUA, suíte automatizada em pytest e CI no GitHub Actions.',
             proj2Badge: 'Python · Códice de Conhecimento',
             proj2Desc: 'Repositório estruturado e códice de conhecimento conectando filosofia, humanidades e cultura geral.',
-            proj3Badge: '★ 8 · Machine Learning',
+            proj3Badge: 'Machine Learning · Referência',
             proj3Desc: 'Guia de referência com curadoria de cursos, artigos técnicos e materiais fundamentais em machine learning.',
 
             skillsKicker: 'CAPACIDADES TÉCNICAS',
